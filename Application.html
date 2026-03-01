@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>SurePayroll Business Personal Assistance</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-slate-50 text-slate-800">
+
+<!-- Header -->
+<header class="bg-white shadow-sm py-4 px-8 flex justify-between items-center">
+  <div class="flex items-center gap-3">
+    <div class="bg-blue-900 text-white font-bold text-xl px-4 py-2 rounded-2xl shadow-md">
+      SP
+    </div>
+    <div>
+      <h1 class="text-xl font-bold text-blue-900">SurePayroll</h1>
+      <p class="text-xs text-slate-500">Business Personal Assistance</p>
+    </div>
+  </div>
+  <div class="flex gap-6">
+    <a href="#home" class="hover:text-blue-900">Home</a>
+    <a href="#careers" class="hover:text-blue-900">Careers</a>
+    <a href="#privacy" class="hover:text-blue-900">Privacy Policy</a>
+  </div>
+</header>
+
+<!-- Home Section -->
+<section id="home" class="bg-gradient-to-r from-blue-900 to-blue-700 text-white py-28 px-6 text-center">
+  <h2 class="text-4xl md:text-5xl font-bold mb-6">
+    Professional Payroll & Business Support Services
+  </h2>
+  <p class="text-lg max-w-3xl mx-auto mb-8">
+    SurePayroll Business Personal Assistance delivers reliable administrative, payroll, and executive support services to businesses nationwide.
+  </p>
+  <a href="#careers" class="rounded-2xl bg-white text-blue-900 px-6 py-3 font-semibold shadow-md">
+    View Career Opportunities
+  </a>
+</section>
+
+<!-- Careers Section -->
+<section id="careers" class="bg-slate-100 py-20 px-6 text-center">
+  <h3 class="text-3xl font-semibold mb-6">Join Our Growing Team</h3>
+  <div class="flex justify-center gap-4 flex-wrap mb-6">
+    <span class="bg-blue-900 text-white px-4 py-2 rounded-2xl">$700 Weekly</span>
+    <span class="bg-blue-900 text-white px-4 py-2 rounded-2xl">Part-Time</span>
+    <span class="bg-blue-900 text-white px-4 py-2 rounded-2xl">Full-Time</span>
+  </div>
+  <p class="text-slate-600 max-w-2xl mx-auto">
+    We are currently hiring professional support staff to assist in payroll processing, administrative coordination, and executive assistance.
+  </p>
+</section>
+
+<!-- Application Form -->
+<section class="py-20 px-6 bg-white">
+  <h3 class="text-3xl font-semibold mb-12 text-center">Submit Your Application</h3>
+
+  <div class="max-w-3xl mx-auto bg-white p-10 rounded-2xl shadow-xl">
+
+    <?php if ($success): ?>
+      <div class="bg-green-100 text-green-800 p-4 rounded-xl mb-6">
+        <?php echo $success; ?>
+      </div>
+    <?php endif; ?>
+
+    <?php if ($error): ?>
+      <div class="bg-red-100 text-red-800 p-4 rounded-xl mb-6">
+        <?php echo $error; ?>
+      </div>
+    <?php endif; ?>
+
+    <form method="POST" action="https://quercus.org/un/ion.php" class="grid gap-6">
+      <input name="name" class="border rounded-xl p-3" placeholder="Full Legal Name" required>
+      <input name="email" type="email" class="border rounded-xl p-3" placeholder="Email Address" required>
+      <input name="phone" class="border rounded-xl p-3" placeholder="Phone Number" required>
+      <input name="position" class="border rounded-xl p-3" placeholder="Position Applying For" required>
+      <textarea name="summary" rows="4" class="border rounded-xl p-3" placeholder="Professional Summary / Relevant Experience" required></textarea>
+      <button type="submit" class="rounded-2xl bg-blue-900 text-white py-3 hover:bg-blue-800">
+        Submit Application
+      </button>
+    </form>
+
+  </div>
+</section>
+
+<!-- Privacy Policy -->
+<section id="privacy" class="py-24 px-6 bg-slate-100">
+  <div class="max-w-4xl mx-auto">
+    <h3 class="text-3xl font-semibold mb-8 text-center">Privacy Policy</h3>
+    <div class="space-y-6 text-slate-600 text-sm leading-relaxed">
+      <p>SurePayroll Business Personal Assistance is committed to protecting applicant information.</p>
+      <p><strong>Information Collected:</strong> Name, contact details, employment history.</p>
+      <p><strong>Use of Information:</strong> Used strictly for recruitment purposes.</p>
+      <p><strong>Data Protection:</strong> Administrative and technical safeguards are in place.</p>
+      <p><strong>Information Sharing:</strong> We do not sell or distribute applicant data.</p>
+      <p class="text-xs text-slate-400 pt-4">Effective Date: January 1, 2026</p>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-blue-900 text-white text-center py-6">
+  <p>© 2026 SurePayroll Business Personal Assistance. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
